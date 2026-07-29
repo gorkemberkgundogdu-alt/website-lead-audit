@@ -1,0 +1,4 @@
+interface:
+  display_name: "Portfolio Opportunity Snapshot"
+  short_description: "Premium UX and portfolio audit generator"
+  default_prompt: "Use $website-lead-audit to create a product-design-led opportunity snapshot for this prospect website: [URL]"
