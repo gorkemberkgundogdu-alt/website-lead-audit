@@ -39,7 +39,7 @@ Clone or download this repository, then copy the entire folder to your personal 
 **Windows / PowerShell**
 
 ```powershell
-git clone https://github.com/YOUR-USERNAME/website-lead-audit.git
+git clone https://github.com/gorkemberkgundogdu-alt/website-lead-audit.git
 Copy-Item .\website-lead-audit "$env:USERPROFILE\.codex\skills\website-lead-audit" -Recurse
 ```
 
@@ -77,7 +77,7 @@ Skills can be personal (available in every project) or project-scoped.
 **Windows / PowerShell**
 
 ```powershell
-git clone https://github.com/YOUR-USERNAME/website-lead-audit.git
+git clone https://github.com/gorkemberkgundogdu-alt/website-lead-audit.git
 New-Item -ItemType Directory -Force "$env:USERPROFILE\.claude\skills" | Out-Null
 Copy-Item .\website-lead-audit "$env:USERPROFILE\.claude\skills\website-lead-audit" -Recurse
 ```
